@@ -1,0 +1,22 @@
+PS C:\Users\Arthur\Desktop\artesa> [93mclaude [90m--settings [36m"C:/Users/Arthur/AppData/Local/kpaflow/claude/settings.json" [90m--mcp-config [36m"C:/Users/Arthur/AppData/Local/kpaflow/claude/mcp.json" [90m--plugin-dir [36m"C:/Users/Arthur/AppData/Local/kpaflow/claude/plugin" [90m--dangerously-skip-permissions --session-id [37m10f55aa0-1791-4e22-a9a4-44d1b33cffb5; [92mif [37m([92m$LASTEXITCODE [90m-ne [97m0[37m) { [93mclaude [90m--settings [36m"C:/Users/Arthur/AppData/Local/kpaflow/claude/settings.json" [90m--mcp-config [36m"C:/Users/Arthur/AppData/Local/kpaflow/claude/mcp.json" [90m--plugin-dir [36m"C:/Users/Arthur/AppData/Local/kpaflow/claude/plugin" [90m--dangerously-skip-permissions --resume [37m10f55aa0-1791-4e22-a9a4-44d1b33cffb5 }; [92mif [37m([92m$LASTEXITCODE [90m-ne [97m0[37m) { [93mWrite-Host [36m'! Sessao deste terminal em conflito - abrindo conversa nova.' [90m-ForegroundColor [37mYellow; [93mclaude [90m--settings [36m"C:/Users/Arthur/AppData/Local/kpaflow/claude/settings.json" [90m--mcp-config [36m"C:/Users/Arthur/AppData/Local/kpaflow/claude/mcp.json" [90m--plugin-dir [36m"C:/Users/Arthur/AppData/Local/kpaflow/claude/plugin" [90m--dangerously-skip-permissions [37m}
+
+[38;2;255;193;7m──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[1C[1mAccessing[1Cworkspace:
+
+[1C[39mC:\Users\Arthur\Desktop\artesa
+
+[1C[0mQuick[1Csafety[1Ccheck:[1CIs[1Cthis[1Ca[1Cproject[1Cyou[1Ccreated[1Cor[1Cone[1Cyou[1Ctrust?[1C(Like[1Cyour[1Cown[1Ccode,[1Ca[1Cwell-known[1Copen[1Csource
+[1Cproject,[1Cor[1Cwork[1Cfrom[1Cyour[1Cteam).[1CIf[1Cnot,[1Ctake[1Ca[1Cmoment[1Cto[1Creview[1Cwhat's[1Cin[1Cthis[1Cfolder[1Cfirst.
+
+[1CClaude[1CCode'll[1Cbe[1Cable[1Cto[1Cread,[1Cedit,[1Cand[1Cexecute[1Cfiles[1Chere.
+
+[1C[38;2;153;153;153mSecurity[1Cguide
+
+[1C[38;2;177;185;249m>[1C[38;2;153;153;153m1.[1C[38;2;78;186;101mYes, I trust this folder[1C√
+[0m   [38;2;153;153;153m2. [0mNo, exit
+
+ [38;2;153;153;153mEnter to confirm · Esc to cancel
+
+
+
+[7A[32C[0m
